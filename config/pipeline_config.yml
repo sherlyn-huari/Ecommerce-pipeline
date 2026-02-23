@@ -1,0 +1,29 @@
+project:
+  name: ecommerce-pipeline
+  domain: ecommerce
+  owner: alehuso
+
+paths:
+  raw: data/raw
+  bronze: data/bronze
+  silver: data/silver
+  gold: data/gold
+
+pipelines:
+  bronze:
+    mode: batch
+    source_format: jsonl
+  silver:
+    mode: batch
+    source_format: jsonl
+  gold:
+    mode: batch
+    source_format: jsonl
+
+quality:
+  fail_on_error: true
+  checks:
+    - non_empty
+    - required_fields
+    - uniqueness
+    - revenue_reconciliation
