@@ -1,0 +1,10 @@
+{"customer_id": 1, "full_name": "john doe", "email": "john@gmail.com", "username": "johnd", "city": "kilcoole", "zipcode": "12926-3874", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 2, "full_name": "david morrison", "email": "morrison@gmail.com", "username": "mor_2314", "city": "kilcoole", "zipcode": "12926-3874", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 3, "full_name": "kevin ryan", "email": "kevin@gmail.com", "username": "kevinryan", "city": "Cullman", "zipcode": "29567-1452", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 4, "full_name": "don romer", "email": "don@gmail.com", "username": "donero", "city": "San Antonio", "zipcode": "98234-1734", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 5, "full_name": "derek powell", "email": "derek@gmail.com", "username": "derek", "city": "san Antonio", "zipcode": "80796-1234", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 6, "full_name": "david russell", "email": "david_r@gmail.com", "username": "david_r", "city": "el paso", "zipcode": "12346-0456", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 7, "full_name": "miriam snyder", "email": "miriam@gmail.com", "username": "snyder", "city": "fresno", "zipcode": "96378-0245", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 8, "full_name": "william hopkins", "email": "william@gmail.com", "username": "hopkins", "city": "mesa", "zipcode": "96378-0245", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 9, "full_name": "kate hale", "email": "kate@gmail.com", "username": "kate_h", "city": "miami", "zipcode": "96378-0245", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
+{"customer_id": 10, "full_name": "jimmie klein", "email": "jimmie@gmail.com", "username": "jimmie_k", "city": "fort wayne", "zipcode": "10256-4532", "_ingested_at": "2026-02-24T02:26:26.036938+00:00"}
